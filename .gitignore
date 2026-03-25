@@ -1,0 +1,53 @@
+# Python
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+*.pyd
+*.pyc
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+.DS_Store
+
+# Django migrations (optional, agar siz version control’da saqlamoqchi bo‘lsangiz olib tashlang)
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# PyCharm/VSCode
+.idea/
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Environments
+.env
+*.env
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# pytest cache
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
