@@ -69,11 +69,13 @@
   
 | 🔐 **Authentication** | 🎬 **Filmlar** | ⭐ **Baholash** |
 |:---:|:---:|:---:|
-| <img src="https://via.placeholder.com/300x200.png?text=Login+API" width="250"/> | <img src="https://via.placeholder.com/300x200.png?text=Movies+List" width="250"/> | <img src="https://via.placeholder.com/300x200.png?text=Like+System" width="250"/> |
+| <img src="https://img.icons8.com/fluency/96/null/login-rounded-right.png" width="70"/> | <img src="https://img.icons8.com/fluency/96/null/movie-projector.png" width="70"/> | <img src="https://img.icons8.com/fluency/96/null/like.png" width="70"/> |
+| `POST /api/auth/login/` | `GET /api/movies/` | `POST /api/movies/1/like/` |
 
-| 💬 **Izohlar** | 📧 **Xabarlar** | 📊 **Filtering** |
+| 💬 **Izohlar** | 📧 **Xabarlar** | 🔍 **Filtering** |
 |:---:|:---:|:---:|
-| <img src="https://via.placeholder.com/300x200.png?text=Reviews" width="250"/> | <img src="https://via.placeholder.com/300x200.png?text=Notifications" width="250"/> | <img src="https://via.placeholder.com/300x200.png?text=Filter+Example" width="250"/> |
+| <img src="https://img.icons8.com/fluency/96/null/comments.png" width="70"/> | <img src="https://img.icons8.com/fluency/96/null/email.png" width="70"/> | <img src="https://img.icons8.com/fluency/96/null/filter.png" width="70"/> |
+| `POST /api/movies/1/reviews/` | `GET /api/notifications/` | `GET /api/movies/?genre=action` |
 
 </div>
 
